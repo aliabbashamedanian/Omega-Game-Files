@@ -1,6 +1,8 @@
 
 {
-  "version_code": 1,
-  "url_launcher": "",
-  "url_cache_files": "https://raw.githubusercontent.com/aliabbashamedanian/Omega-Game-Files/main/files.json"
+  "client_config": {
+    "version_code": 105,
+    "url_launcher": "",
+    "url_cache_files": "https://raw.githubusercontent.com/aliabbashamedanian/Omega-Game-Files/main/files.json"
+  }
 }
